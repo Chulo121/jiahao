@@ -92,7 +92,7 @@ article a,p{font-size:0.9375rem}
 .journey video{display:block;max-width:clamp(740px,72%,1200px);margin:0.875rem auto;border-radius:0.75rem}
 .journey p{max-width:clamp(740px,72%,1200px);margin:auto;font-size:0.875rem}
 
-footer{justify-content:flex-end}
+footer .copyright{color:#697381;font-size:0.8125rem}
 
 
 @media(max-width:720px){.journey video,.journey p{max-width:100%}}
